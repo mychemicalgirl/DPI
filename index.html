@@ -20,7 +20,11 @@
         <a class="nav-item">Verbali</a>
         <a class="nav-item">Ordini</a>
       </nav>
-      <div class="profile">Profilo Utente</div>
+      <div class="profile">
+        <span id="user-display">Non autenticato</span>
+        <button id="btn-login" class="btn small">Accedi</button>
+        <button id="btn-logout" class="btn small" style="display:none">Esci</button>
+      </div>
     </div>
   </header>
 
@@ -34,7 +38,8 @@
       <div class="card">
         <h3>ASSEGNAZIONI DPI</h3>
         <button id="new-assignment" class="btn primary">Nuova Assegnazione</button>
-        <div class="muted">Ultime Assegnazioni Effettuate:<br>Rossi, Bianchi, Verdi</div>
+        <div class="muted">Ultime Assegnazioni Effettuate:</div>
+        <ul id="assignments-list" class="files"></ul>
       </div>
 
       <div class="card">
@@ -55,10 +60,14 @@
         <div class="search">
           <input id="search-verbale" placeholder="Cerca Verbale...">
         </div>
-        <ul class="files">
-          <li>Verbale_2024_001.pdf</li>
-          <li>Verbale_2023_125.pdf</li>
-        </ul>
+        <div style="display:flex;gap:10px;align-items:center;margin-top:8px">
+          <form id="form-upload" enctype="multipart/form-data">
+            <input id="file-input" type="file" name="file">
+            <button type="submit" class="btn">Carica</button>
+          </form>
+          <div class="muted small">Carica verbali PDF (admin richiesto)</div>
+        </div>
+        <ul id="verbals-list" class="files"></ul>
       </div>
 
       <div class="card">
@@ -75,6 +84,36 @@
       <span class="links">Termini de Servico</span>
     </div>
   </footer>
+
+  <!-- Login Modal -->
+  <div id="modal-login" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <h3>Accedi</h3>
+      <form id="form-login">
+        <label>Username<input name="username" required></label>
+        <label>Password<input name="password" type="password" required></label>
+        <div class="modal-actions">
+          <button type="submit" class="btn primary">Accedi</button>
+          <button type="button" id="close-login" class="btn">Annulla</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Assignment Modal -->
+  <div id="modal-assign" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <h3>Nuova Assegnazione</h3>
+      <form id="form-assign">
+        <label>Nome assegnatario<input name="assignee" required></label>
+        <label>DPI<input name="dpi_item" required></label>
+        <div class="modal-actions">
+          <button type="submit" class="btn primary">Salva</button>
+          <button type="button" id="close-assign" class="btn">Annulla</button>
+        </div>
+      </form>
+    </div>
+  </div>
 
   <script src="js/app.js"></script>
 </body>

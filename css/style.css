@@ -25,6 +25,7 @@ body{font-family:Inter,Segoe UI,Helvetica,Arial,sans-serif;margin:0;background:#
 .card{background:var(--card-bg);border:1px solid var(--border);padding:18px;border-radius:12px;min-height:140px}
 .card h3{margin:0 0 10px 0;color:var(--blue)}
 .btn{padding:10px 14px;border-radius:8px;border:0;cursor:pointer}
+.btn.small{padding:6px 8px;font-size:13px;border-radius:6px}
 .btn.primary{background:var(--accent);color:#fff}
 .btn.secondary{background:#fff;color:var(--accent);border:1px solid var(--accent)}
 .muted{color:var(--muted);margin-top:12px}
@@ -36,3 +37,17 @@ body{font-family:Inter,Segoe UI,Helvetica,Arial,sans-serif;margin:0;background:#
 .footer .container{display:flex;justify-content:space-between}
 .donut{width:72px;height:72px;border-radius:50%;background:conic-gradient(var(--accent) 0 70%, #dbeefc 0);display:flex;align-items:center;justify-content:center;color:var(--accent);font-weight:700}
 @media(max-width:760px){.cards{grid-template-columns:1fr}.topbar-inner{flex-wrap:wrap}.nav{order:3;width:100%;gap:8px}}
+
+/* Modal styles */
+.modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(10,20,40,0.45);z-index:60}
+.modal[aria-hidden="false"]{display:flex}
+.modal-content{background:#fff;padding:18px;border-radius:12px;min-width:320px;max-width:520px;border:1px solid var(--border)}
+.modal-content h3{margin-top:0;color:var(--blue)}
+.modal-content label{display:block;margin:10px 0}
+.modal-content input{width:100%;padding:8px;border-radius:8px;border:1px solid var(--border)}
+.modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:12px}
+
+.files a{color:var(--accent);text-decoration:none}
+.files a:hover{text-decoration:underline}
+
+
