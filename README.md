@@ -1,0 +1,2 @@
+# DPI
+Management of DPI
