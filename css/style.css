@@ -1,0 +1,38 @@
+:root{
+  --blue:#2b6fb3;
+  --light:#e9f2fb;
+  --muted:#7a8b9a;
+  --card-bg:#f7fbff;
+  --border:#d3e6fb;
+  --accent:#0b77d1;
+}
+*{box-sizing:border-box}
+body{font-family:Inter,Segoe UI,Helvetica,Arial,sans-serif;margin:0;background:#f1f6fb;color:#123}
+.container{max-width:980px;margin:0 auto;padding:20px}
+.topbar{background:linear-gradient(180deg,var(--blue),#2a5f99);color:#fff;padding:14px 0}
+.topbar-inner{display:flex;align-items:center;gap:20px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand h1{font-size:18px;margin:0}
+.logo{width:42px;height:42px}
+.nav{display:flex;gap:12px;margin-left:20px;flex:1}
+.nav-item{padding:8px 12px;border-radius:6px;opacity:0.95}
+.nav-item.active{background:rgba(255,255,255,0.12)}
+.profile{font-size:14px;opacity:0.95}
+.hero{background:linear-gradient(90deg,var(--light),#ffffff);border:1px solid var(--border);padding:22px;border-radius:12px;margin:18px 0}
+.hero h2{margin:0 0 8px 0;color:var(--blue)}
+.hero p{margin:0;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:18px}
+.card{background:var(--card-bg);border:1px solid var(--border);padding:18px;border-radius:12px;min-height:140px}
+.card h3{margin:0 0 10px 0;color:var(--blue)}
+.btn{padding:10px 14px;border-radius:8px;border:0;cursor:pointer}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.secondary{background:#fff;color:var(--accent);border:1px solid var(--accent)}
+.muted{color:var(--muted);margin-top:12px}
+.small{font-size:13px}
+.search input{padding:8px;border-radius:8px;border:1px solid var(--border);width:100%}
+.files{margin:10px 0 0 12px;padding:0}
+.files li{list-style:disc;color:var(--muted);margin:6px 0}
+.footer{background:#123b63;color:#fff;padding:14px 0;margin-top:26px}
+.footer .container{display:flex;justify-content:space-between}
+.donut{width:72px;height:72px;border-radius:50%;background:conic-gradient(var(--accent) 0 70%, #dbeefc 0);display:flex;align-items:center;justify-content:center;color:var(--accent);font-weight:700}
+@media(max-width:760px){.cards{grid-template-columns:1fr}.topbar-inner{flex-wrap:wrap}.nav{order:3;width:100%;gap:8px}}

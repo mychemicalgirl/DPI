@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HSE Guardian - Gestione DPI</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <img src="assets/logo.svg" alt="HSE Guardian" class="logo">
+        <h1>HSE Guardian</h1>
+      </div>
+      <nav class="nav">
+        <a class="nav-item active">Dashboard</a>
+        <a class="nav-item">Assegnazione DPI</a>
+        <a class="nav-item">Scadenze</a>
+        <a class="nav-item">Verbali</a>
+        <a class="nav-item">Ordini</a>
+      </nav>
+      <div class="profile">Profilo Utente</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>GESTIONE DPI AZIENDALI</h2>
+      <p>Monitora assegnazioni, scadenze, verbali e ordini in modo semplice ed efficiente.</p>
+    </section>
+
+    <section class="cards">
+      <div class="card">
+        <h3>ASSEGNAZIONI DPI</h3>
+        <button id="new-assignment" class="btn primary">Nuova Assegnazione</button>
+        <div class="muted">Ultime Assegnazioni Effettuate:<br>Rossi, Bianchi, Verdi</div>
+      </div>
+
+      <div class="card">
+        <h3>SCADENZE</h3>
+        <div class="chart-placeholder"> 
+          <div class="donut"><span>45</span></div>
+        </div>
+        <div class="muted small">Scadenza Prossime (30gg): 45 DPI<br>
+          <ul>
+            <li>Caschi (Gunti Speciali)</li>
+            <li>Guanti (15/10/2024)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>ARCHIVIO VERBALI</h3>
+        <div class="search">
+          <input id="search-verbale" placeholder="Cerca Verbale...">
+        </div>
+        <ul class="files">
+          <li>Verbale_2024_001.pdf</li>
+          <li>Verbale_2023_125.pdf</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>VERIFICA PERIODICA DPI</h3>
+        <button class="btn secondary">Nuova Verifica Ordina</button>
+        <div class="muted small">Caschi (01/2024), Speciali, Imbracature DPI \n Verifiche (01/2024) (03/10/2024)</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <span>© 2025 HSE Guardian - Tutti i diritti riservati.</span>
+      <span class="links">Termini de Servico</span>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
